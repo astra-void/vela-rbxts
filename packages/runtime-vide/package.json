@@ -49,10 +49,10 @@
 	},
 	"devDependencies": {
 		"@rbxts/compiler-types": "^3.0.0-types.0",
-		"@rbxts/types": "^1.0.958",
+		"@rbxts/types": "^1.0.965",
+		"@rbxts/vide": "^0.6.1",
 		"roblox-ts": "^3.0.0",
-		"typescript": "5.9.3",
-		"@rbxts/vide": "^0.6.1"
+		"typescript": "5.9.3"
 	},
 	"peerDependencies": {
 		"@rbxts/vide": "^0.6.1"

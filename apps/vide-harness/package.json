@@ -19,13 +19,13 @@
 	},
 	"dependencies": {
 		"@rbxts/services": "^1.6.0",
+		"@rbxts/vela-runtime-vide": "workspace:*",
 		"@rbxts/vide": "^0.6.1",
-		"vela-rbxts": "workspace:*",
-		"@rbxts/vela-runtime-vide": "workspace:*"
+		"vela-rbxts": "workspace:*"
 	},
 	"devDependencies": {
 		"@rbxts/compiler-types": "^3.0.0-types.0",
-		"@rbxts/types": "^1.0.958",
+		"@rbxts/types": "^1.0.965",
 		"roblox-ts": "^3.0.0",
 		"typescript": "5.9.3"
 	}

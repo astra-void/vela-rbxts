@@ -144,11 +144,11 @@
 		"vscode-languageclient": "^10.1.0"
 	},
 	"devDependencies": {
-		"@vela-rbxts/rbxtsc-host": "workspace:*",
-		"esbuild": "^0.28.1",
-		"@vscode/vsce": "^4.1.0",
 		"@types/node": "^24.10.1",
 		"@types/vscode": "^1.91.0",
+		"@vela-rbxts/rbxtsc-host": "workspace:*",
+		"@vscode/vsce": "^4.1.1",
+		"esbuild": "^0.28.1",
 		"typescript": "5.9.3"
 	}
 }
