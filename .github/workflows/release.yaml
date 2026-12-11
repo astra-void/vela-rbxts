@@ -91,7 +91,7 @@ jobs:
       - name: Resolve release tag
         id: version
         run: |
-          version="$(pnpm -s release:current-version)"
+          version="$(pnpm -s run release:current-version)"
 
           case "${version}" in
             *-*) npm_tag="next" ;;
