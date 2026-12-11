@@ -18,8 +18,8 @@
 		"clean": "node -e \"const fs=require('node:fs');fs.rmSync('out',{recursive:true,force:true});\""
 	},
 	"dependencies": {
-		"@rbxts/react": "^17.3.7-ts.1",
-		"@rbxts/react-roblox": "^17.3.7-ts.1",
+		"@rbxts/react": "^17.3.7-ts.2",
+		"@rbxts/react-roblox": "^17.3.7-ts.2",
 		"@rbxts/services": "^1.6.0",
 		"@rbxts/vela-runtime": "workspace:*",
 		"vela-rbxts": "workspace:*"
