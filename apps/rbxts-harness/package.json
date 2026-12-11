@@ -18,15 +18,15 @@
 		"clean": "node -e \"const fs=require('node:fs');fs.rmSync('out',{recursive:true,force:true});\""
 	},
 	"dependencies": {
-		"vela-rbxts": "workspace:*",
 		"@rbxts/react": "^17.3.7-ts.1",
 		"@rbxts/react-roblox": "^17.3.7-ts.1",
+		"@rbxts/services": "^1.6.0",
 		"@rbxts/vela-runtime": "workspace:*",
-		"@rbxts/services": "^1.6.0"
+		"vela-rbxts": "workspace:*"
 	},
 	"devDependencies": {
 		"@rbxts/compiler-types": "^3.0.0-types.0",
-		"@rbxts/types": "^1.0.958",
+		"@rbxts/types": "^1.0.965",
 		"@rbxts/vela-runtime": "workspace:*",
 		"roblox-ts": "^3.0.0",
 		"typescript": "5.9.3"

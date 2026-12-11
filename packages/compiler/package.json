@@ -86,8 +86,8 @@
     "clean": "node -e \"const fs=require('node:fs');for (const file of ['dist','index.js','index.d.ts','.npm','npm']) fs.rmSync(file,{recursive:true,force:true});for (const entry of fs.readdirSync('.')) if (entry.endsWith('.node')) fs.rmSync(entry,{force:true});\""
   },
   "devDependencies": {
-    "@vela-rbxts/config": "workspace:*",
-    "@napi-rs/cli": "^3.6.2",
-    "@rbxts/vela-runtime": "workspace:*"
+    "@napi-rs/cli": "^3.12.0",
+    "@rbxts/vela-runtime": "workspace:*",
+    "@vela-rbxts/config": "workspace:*"
   }
 }

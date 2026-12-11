@@ -1,4 +1,5 @@
 export type {
+	ClassNameEdit,
 	CompletionItem,
 	CompletionRequest,
 	CompletionResponse,
@@ -12,7 +13,6 @@ export type {
 	EditorOptions,
 	EditorRange,
 	HoverContent,
-	ClassNameEdit,
 	HoverRequest,
 	HoverResponse,
 	InlayHint,
